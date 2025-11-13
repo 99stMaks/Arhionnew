@@ -1,0 +1,52 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs and data
+*.log
+*.pid
+bot_output.log
+clients_data.csv
+leads_backup/
+
+# Documentation
+*.md
+*.pdf
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Google Credentials (will be set via env vars)
+service_account.json
+*-credentials.json
+
+# Images (except required ones)
+*.jpg
+*.png
+!photo_2025-10-14_14-31-03.jpg
+
+# Scripts
+*.sh
